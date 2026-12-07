@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Build a single self-contained index.html: inlines the images in src/ as data URIs."""
+"""Build the self-contained pages: inlines the images in src/ as data URIs.
+
+template.html    -> index.html      (Portuguese)
+template.en.html -> en/index.html   (English)
+"""
 import base64
 import pathlib
 import re
 
 src = pathlib.Path(__file__).resolve().parent
-html = (src / "template.html").read_text(encoding="utf-8")
+root = src.parent
 
 
 def inline(match):
@@ -14,6 +18,9 @@ def inline(match):
     return f"data:{mime};base64," + base64.b64encode(data).decode()
 
 
-out = src.parent / "index.html"
-out.write_text(re.sub(r"\{\{([\w.-]+\.(?:jpg|png))\}\}", inline, html), encoding="utf-8")
-print(out, out.stat().st_size, "bytes")
+for template, target in [("template.html", "index.html"), ("template.en.html", "en/index.html")]:
+    html = (src / template).read_text(encoding="utf-8")
+    out = root / target
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(re.sub(r"\{\{([\w.-]+\.(?:jpg|png))\}\}", inline, html), encoding="utf-8")
+    print(out, out.stat().st_size, "bytes")

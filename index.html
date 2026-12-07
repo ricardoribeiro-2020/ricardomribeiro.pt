@@ -9,6 +9,9 @@
 <meta property="og:description" content="Física teórica do estado sólido, materiais bidimensionais e divulgação de ciência.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.ricardomribeiro.pt/">
+<link rel="canonical" href="https://www.ricardomribeiro.pt/">
+<link rel="alternate" hreflang="pt" href="https://www.ricardomribeiro.pt/">
+<link rel="alternate" hreflang="en" href="https://www.ricardomribeiro.pt/en/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f3447'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23f2b705'%3ERR%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,6 +48,7 @@
   .nav ul { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; overflow-x: auto; }
   .nav li a { display: block; padding: 8px 12px; border-radius: 6px; font-weight: 600; font-size: 16px; color: var(--ink); text-decoration: none; white-space: nowrap; }
   .nav li a:hover { background: var(--tint); color: var(--navy); }
+  .nav li a.lang { margin-left: 8px; padding: 5px 10px; border: 1.5px solid var(--line); font-size: 14px; letter-spacing: .04em; color: var(--slate); }
 
   /* Abertura */
   .hero { background: var(--navy); color: #fff; }
@@ -147,7 +151,11 @@
     .facts { grid-template-columns: 1fr; }
     section { padding: 56px 0; }
     .brand { display: none; }
-    .nav .wrap { padding: 0 12px; }
+    .nav .wrap { padding: 0 6px; }
+    .nav ul { gap: 0; }
+    .nav li a { padding: 8px 5px; font-size: 14.5px; }
+    .nav li a.lang { margin-left: 3px; padding: 4px 6px; font-size: 13px; }
+    .nav li:last-child { position: sticky; right: 0; background: #fff; display: flex; align-items: center; padding-left: 2px; }
     .book { grid-template-columns: 96px 1fr; gap: 18px; padding: 18px; }
     .list li { grid-template-columns: 92px 1fr; gap: 10px; }
   }
@@ -166,6 +174,7 @@
       <li><a href="#divulgacao">Divulgação</a></li>
       <li><a href="#opiniao">Opinião</a></li>
       <li><a href="#contacto">Contacto</a></li>
+      <li><a class="lang" href="en/" lang="en" hreflang="en" aria-label="English version">EN</a></li>
     </ul>
   </div>
 </nav>
