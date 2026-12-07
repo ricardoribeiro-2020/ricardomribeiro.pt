@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research — Ricardo Mendes Ribeiro</title>
+<meta name="description" content="Research areas, scientific publications, research projects and affiliations of Ricardo Mendes Ribeiro.">
+<meta property="og:title" content="Research — Ricardo Mendes Ribeiro">
+<meta property="og:description" content="Research areas, scientific publications, research projects and affiliations of Ricardo Mendes Ribeiro.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.ricardomribeiro.pt/en/research/">
+<link rel="canonical" href="https://www.ricardomribeiro.pt/en/research/">
+<link rel="alternate" hreflang="pt" href="https://www.ricardomribeiro.pt/investigacao/">
+<link rel="alternate" hreflang="en" href="https://www.ricardomribeiro.pt/en/research/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f3447'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23f2b705'%3ERR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1c2630;
+    --muted: #5b6875;
+    --navy: #1f3447;
+    --slate: #576c7e;      /* cor do tema do site actual */
+    --link: #2c5d85;
+    --gold: #f2b705;       /* amarelo do cabeçalho actual */
+    --paper: #ffffff;
+    --tint: #f4f6f8;
+    --line: #dfe4e9;
+    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --sans: "Source Sans 3", "Open Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { margin: 0; font: 400 18px/1.6 var(--sans); color: var(--ink); background: var(--paper); -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--navy); }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 3px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  .skip { position: absolute; left: -999px; }
+  .skip:focus { left: 12px; top: 12px; background: #fff; padding: 8px 12px; z-index: 20; }
+
+  /* Barra de navegação */
+  .nav { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 60px; }
+  .brand { font: 700 20px/1 var(--serif); color: var(--navy); text-decoration: none; white-space: nowrap; }
+  .nav ul { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; overflow-x: auto; }
+  .nav li a { display: block; padding: 8px 12px; border-radius: 6px; font-weight: 600; font-size: 16px; color: var(--ink); text-decoration: none; white-space: nowrap; }
+  .nav li a:hover { background: var(--tint); color: var(--navy); }
+  .nav li a.lang { margin-left: 8px; padding: 5px 10px; border: 1.5px solid var(--line); font-size: 14px; letter-spacing: .04em; color: var(--slate); }
+
+  /* Abertura */
+  .hero { background: var(--navy); color: #fff; }
+  .hero .wrap { display: grid; grid-template-columns: 1fr 300px; gap: 56px; align-items: center; padding-top: 72px; padding-bottom: 72px; }
+  .eyebrow { font-size: 14px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin: 0 0 14px; }
+  h1 { font: 700 clamp(38px, 6vw, 58px)/1.08 var(--serif); margin: 0 0 18px; letter-spacing: -.01em; }
+  .hero p.lead { font-size: 21px; line-height: 1.5; color: #d9e2ea; margin: 0 0 30px; max-width: 34em; }
+  .hero p.lead a { color: #fff; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 8px; font-weight: 700; font-size: 17px; text-decoration: none; border: 2px solid transparent; }
+  .btn.primary { background: var(--gold); color: var(--navy); }
+  .btn.primary:hover { background: #ffc91f; color: var(--navy); }
+  .btn.ghost { border-color: rgba(255,255,255,.45); color: #fff; }
+  .btn.ghost:hover { border-color: #fff; color: #fff; }
+  .portrait { border-radius: 14px; aspect-ratio: 4/5; object-fit: cover; width: 100%; box-shadow: 14px 14px 0 var(--gold); }
+
+  /* Secções */
+  section { padding: 76px 0; }
+  section.tinted { background: var(--tint); }
+  h2 { font: 700 34px/1.2 var(--serif); color: var(--navy); margin: 0 0 8px; }
+  h2::after { content: ""; display: block; width: 56px; height: 4px; background: var(--gold); margin-top: 14px; border-radius: 2px; }
+  .intro { color: var(--muted); max-width: 40em; margin: 18px 0 36px; }
+  h3 { font: 700 21px/1.3 var(--sans); color: var(--navy); margin: 0 0 12px; }
+  .two { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: start; }
+  .prose p { margin: 0 0 16px; max-width: 38em; }
+
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 36px 0 0; padding: 0; list-style: none; }
+  .facts li { border-left: 4px solid var(--gold); padding: 4px 0 4px 16px; }
+  .facts b { display: block; font: 700 28px/1.2 var(--serif); color: var(--navy); }
+  .facts span { color: var(--muted); font-size: 16px; line-height: 1.35; display: block; }
+
+  .topics { list-style: none; padding: 0; margin: 0 0 28px; }
+  .topics li { padding: 12px 0 12px 30px; border-bottom: 1px solid var(--line); position: relative; }
+  .topics li::before { content: ""; position: absolute; left: 4px; top: 22px; width: 10px; height: 10px; border-radius: 50%; background: var(--gold); }
+  .links { list-style: none; padding: 0; margin: 0; }
+  .links li { margin: 0 0 8px; }
+  .links a { font-weight: 600; }
+  .links a::after { content: " →"; }
+  figure { margin: 0; }
+  figure img { border-radius: 12px; border: 1px solid var(--line); }
+  figcaption { font-size: 15px; color: var(--muted); margin-top: 10px; }
+
+  /* Cartões */
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: transform .15s, box-shadow .15s; }
+  a.card:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(31,52,71,.13); color: inherit; }
+  .card img { width: 100%; aspect-ratio: 2.2/1; object-fit: cover; }
+  .card .body { padding: 18px 20px 20px; }
+  .card .kind { font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--slate); margin: 0 0 4px; }
+  .card h3 { margin: 0 0 6px; }
+  .card p { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.45; }
+  .book { display: grid; grid-template-columns: 150px 1fr; gap: 28px; align-items: center; margin-top: 32px; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .book img { border-radius: 4px; box-shadow: 0 6px 18px rgba(0,0,0,.18); }
+  .book p { margin: 0 0 14px; color: var(--muted); max-width: 34em; }
+  .book .btn { background: var(--navy); color: #fff; font-size: 16px; padding: 9px 18px; }
+  .book .btn:hover { background: var(--slate); color: #fff; }
+
+  /* Listas datadas */
+  .block { margin-top: 44px; }
+  .block > header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 20px; margin-bottom: 6px; }
+  .block > header h3 { margin: 0; }
+  .block > header a { font-weight: 600; font-size: 16px; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { display: grid; grid-template-columns: 104px 1fr; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+  .list time, .list .src { color: var(--muted); font-size: 16px; font-variant-numeric: tabular-nums; padding-top: 1px; }
+  .list a { font-weight: 600; text-decoration: none; }
+  .list a:hover { text-decoration: underline; }
+  .list small { color: var(--muted); font-size: 15px; font-weight: 400; }
+  details { border-bottom: 1px solid var(--line); }
+  details > summary { cursor: pointer; padding: 13px 0; font-weight: 700; color: var(--navy); list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary::after { content: "+"; font: 400 24px/1 var(--sans); color: var(--slate); }
+  details[open] > summary::after { content: "–"; }
+  details > summary span { font-weight: 400; color: var(--muted); font-size: 16px; margin-left: auto; }
+  details .list li:last-child { border-bottom: 0; }
+  details .list { padding-bottom: 8px; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+
+  /* Sobre mim / contacto */
+  dl.meta { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 10px 20px; }
+  dl.meta dt { font-weight: 700; color: var(--navy); }
+  dl.meta dd { margin: 0; }
+  .contact { background: var(--navy); color: #fff; }
+  .contact h2 { color: #fff; }
+  .contact .two { align-items: center; }
+  .contact .email { margin: 26px 0 0; }
+  .social { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .social a { display: block; padding: 9px 16px; border: 1.5px solid rgba(255,255,255,.4); border-radius: 999px; color: #fff; text-decoration: none; font-weight: 600; font-size: 16px; }
+  .social a:hover { background: var(--gold); border-color: var(--gold); color: var(--navy); }
+  footer { background: #17283a; color: #a9b7c4; font-size: 15px; padding: 22px 0; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+  footer a { color: #d9e2ea; }
+
+  @media (max-width: 860px) {
+    body { font-size: 17px; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 40px; padding-top: 48px; padding-bottom: 56px; }
+    .portrait { max-width: 240px; order: -1; box-shadow: 10px 10px 0 var(--gold); }
+    .two, .cols { grid-template-columns: 1fr; gap: 36px; }
+    .cards { grid-template-columns: 1fr; }
+    .facts { grid-template-columns: 1fr; }
+    section { padding: 56px 0; }
+    .brand { display: none; }
+    .nav .wrap { padding: 0 6px; }
+    .nav ul { gap: 0; }
+    .nav li a { padding: 8px 5px; font-size: 14.5px; }
+    .nav li a.lang { margin-left: 3px; padding: 4px 6px; font-size: 13px; }
+    .nav li:last-child { position: sticky; right: 0; background: #fff; display: flex; align-items: center; padding-left: 2px; }
+    .book { grid-template-columns: 96px 1fr; gap: 18px; padding: 18px; }
+    .list li { grid-template-columns: 92px 1fr; gap: 10px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .card { transition: none; } }
+
+  /* Página de investigação */
+  .pagehead { background: var(--navy); color: #fff; }
+  .pagehead .wrap { padding-top: 56px; padding-bottom: 56px; }
+  .pagehead h1 { font-size: clamp(34px, 5vw, 48px); margin-bottom: 14px; }
+  .pagehead p { margin: 0; color: #d9e2ea; max-width: 40em; }
+  .pagehead a { color: #fff; }
+  .subnav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .subnav a { padding: 7px 14px; border: 1.5px solid rgba(255,255,255,.4); border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 16px; }
+  .subnav a:hover { background: var(--gold); border-color: var(--gold); color: var(--navy); }
+  .pubs { list-style: none; margin: 0; padding: 0; }
+  .pubs > li { display: grid; grid-template-columns: 64px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .pubs .yr { font: 700 17px/1.5 var(--sans); color: var(--slate); font-variant-numeric: tabular-nums; }
+  .pubs .ti { font-weight: 600; color: var(--navy); line-height: 1.4; margin: 0 0 4px; }
+  .pubs a.ti, .pubs .ti a { color: var(--link); text-decoration: none; }
+  .pubs .ti a:hover { text-decoration: underline; }
+  .pubs .au { margin: 0 0 3px; font-size: 16px; color: var(--muted); line-height: 1.45; }
+  .pubs .au b { color: var(--ink); font-weight: 600; }
+  .pubs .ref { margin: 0; font-size: 16px; line-height: 1.45; }
+  .pubs .ref a { font-size: 14px; font-weight: 600; margin-left: 8px; padding: 1px 8px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; background: #fff; white-space: nowrap; }
+  .pubs .ref a:hover { border-color: var(--link); }
+  details .pubs > li:last-child { border-bottom: 0; }
+  .pubs .when { font-size: 15px; line-height: 1.5; color: var(--muted); padding-top: 2px; }
+  .pubs.proj > li { grid-template-columns: 150px 1fr; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--gold); color: var(--navy); padding: 1px 8px; border-radius: 4px; margin-left: 8px; vertical-align: 2px; }
+  .aff { list-style: none; padding: 0; margin: 0; }
+  .aff li { padding: 9px 0; border-bottom: 1px solid var(--line); }
+  .aff small { color: var(--muted); font-size: 15px; }
+  @media (max-width: 860px) {
+    .pubs > li { grid-template-columns: 48px 1fr; gap: 10px; }
+    .pubs.proj > li { grid-template-columns: 1fr; gap: 2px; }
+  }
+  .pubs .ref b { margin-left: 2px; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Main navigation">
+  <div class="wrap">
+    <a class="brand" href="../">Ricardo Mendes Ribeiro</a>
+    <ul>
+      <li><a href="../#about">About</a></li>
+      <li><a href="../#research">Research</a></li>
+      <li><a href="../#outreach">Outreach</a></li>
+      <li><a href="../#opinion">Opinion</a></li>
+      <li><a href="../#contact">Contact</a></li>
+      <li><a class="lang" href="../../investigacao/" lang="pt" hreflang="pt" aria-label="Versão em português">PT</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="pagehead" id="top">
+  <div class="wrap">
+    <p class="eyebrow">Scientific research</p>
+    <h1>Publications and projects</h1>
+    <p>Theoretical solid-state physics: two-dimensional materials and first-principles calculations. ORCID: <a href="https://orcid.org/0000-0002-1485-6809">0000-0002-1485-6809</a></p>
+    <div class="subnav">
+      <a href="#publications">Publications</a>
+      <a href="#projects">Research projects</a>
+      <a href="#affiliations">Affiliations</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section>
+  <div class="wrap">
+    <h2>Main areas of research</h2>
+    <ul class="topics" style="margin-top:28px;max-width:38em">
+      <li>Graphene and other 2D materials</li>
+      <li>Density Functional Theory (DFT)</li>
+      <li>Electronic and optical properties calculations</li>
+      <li>Magnetic properties calculations</li>
+    </ul>
+  </div>
+</section>
+
+<section id="publications" class="tinted">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <p class="intro">A selection of published work: only the more relevant or recent. The full record is on <a href="https://orcid.org/0000-0002-1485-6809">ORCID</a>.</p>
+    <ul class="pubs">
+      <li><span class="yr">2025</span><div><p class="ti"><a href="https://doi.org/10.1103/PhysRevLett.134.196903">Electrically Tunable Interband Collective Excitations in Biased Bilayer and Trilayer Graphene</a></p><p class="au">Tomer Eini, M. F. C. Martins Quintela, J. C. G. Henriques, <b>R. M. Ribeiro</b>, Yarden Mazor, N. M. R. Peres, Itai Epstein</p><p class="ref"><i>Phys. Rev. Lett.</i> <b>134</b> (2025) 196903<a href="https://doi.org/10.1103/PhysRevLett.134.196903">DOI</a><a href="https://arxiv.org/abs/2412.03139">arXiv</a></p></div></li>
+      <li><span class="yr">2024</span><div><p class="ti"><a href="https://doi.org/10.1016/j.cpc.2023.108972">Berry: A code for the differentiation of Bloch wavefunctions from DFT calculations</a></p><p class="au">Leander Reascos, Fábio Carneiro, André Pereira, Nuno Filipe Castro, <b>Ricardo Mendes Ribeiro</b></p><p class="ref"><i>Comput. Phys. Commun.</i> <b>295</b> (2024) 108972<a href="https://doi.org/10.1016/j.cpc.2023.108972">DOI</a><a href="https://arxiv.org/abs/2006.02744">arXiv</a></p></div></li>
+      <li><span class="yr">2022</span><div><p class="ti"><a href="https://doi.org/10.1103/PhysRevB.105.115421">Excitonic response of AA′ and AB stacked hBN bilayers</a></p><p class="au">J. C. G. Henriques, B. Amorim, <b>R. M. Ribeiro</b>, N. M. R. Peres</p><p class="ref"><i>Phys. Rev. B</i> <b>105</b> (2022) 115421<a href="https://doi.org/10.1103/PhysRevB.105.115421">DOI</a><a href="https://arxiv.org/abs/2201.06430">arXiv</a></p></div></li>
+      <li><span class="yr">2021</span><div><p class="ti"><a href="https://doi.org/10.1021/acs.nanolett.1c02334">Atomic electrostatic maps of point defects in MoS<sub>2</sub></a></p><p class="au">Sebastian Calderon V, Rafael V. Ferreira, Deepyanti Taneja, Jayanth Raghavendrarao T, Langyan Zhou, <b>Ricardo M. Ribeiro</b>, Deji Akinwande, Paulo J. Ferreira</p><p class="ref"><i>Nano Lett.</i> <b>21</b> (2021) 10157<a href="https://doi.org/10.1021/acs.nanolett.1c02334">DOI</a></p></div></li>
+      <li><span class="yr">2021</span><div><p class="ti"><a href="https://doi.org/10.1016/j.ultramic.2021.113285">Manganese Migration in Li<sub>1−x</sub>Mn<sub>2</sub>O<sub>4</sub> Cathode Materials</a></p><p class="au">S. Calderon V., <b>R. M. Ribeiro</b>, P. J. Ferreira</p><p class="ref"><i>Ultramicroscopy</i> <b>225</b> (2021) 113285<a href="https://doi.org/10.1016/j.ultramic.2021.113285">DOI</a></p></div></li>
+      <li><span class="yr">2020</span><div><p class="ti"><a href="https://arxiv.org/abs/2006.02744v1">Berry connections calculated from first principles</a></p><p class="au">Í. J. M. Moura, G. B. Ventura, <b>R. M. Ribeiro</b></p><p class="ref">arXiv:2006.02744 (2020)<a href="https://arxiv.org/abs/2006.02744v1">arXiv</a></p></div></li>
+      <li><span class="yr">2019</span><div><p class="ti"><a href="https://doi.org/10.1364/JOSAB.36.000674">Excitons in hexagonal boron nitride single-layer: a new platform for polaritonics in the ultraviolet</a></p><p class="au">F. Ferreira, A. J. Chaves, N. M. R. Peres, <b>R. M. Ribeiro</b></p><p class="ref"><i>J. Opt. Soc. Am. B</i> <b>36</b> (2019) 674–683<a href="https://doi.org/10.1364/JOSAB.36.000674">DOI</a><a href="https://arxiv.org/abs/1807.06413">arXiv</a></p></div></li>
+      <li><span class="yr">2018</span><div><p class="ti"><a href="https://doi.org/10.1088/1361-648X/aaa03f">Adsorption of H<sub>2</sub>, O<sub>2</sub>, H<sub>2</sub>O, OH and H on monolayer MoS<sub>2</sub></a></p><p class="au">Fábio Ferreira, Alexandra Carvalho, Ícaro J. M. Moura, José Coutinho, <b>R. M. Ribeiro</b></p><p class="ref"><i>J. Phys.: Condens. Matter</i> <b>30</b> (2018) 035003<a href="https://doi.org/10.1088/1361-648X/aaa03f">DOI</a></p></div></li>
+      <li><span class="yr">2017</span><div><p class="ti"><a href="https://doi.org/10.1103/PhysRevB.96.115431">Improvements in the <i>GW</i> and Bethe-Salpeter-equation calculations on phosphorene</a></p><p class="au">F. Ferreira, <b>R. M. Ribeiro</b></p><p class="ref"><i>Phys. Rev. B</i> <b>96</b> (2017) 115431<a href="https://doi.org/10.1103/PhysRevB.96.115431">DOI</a><a href="https://arxiv.org/abs/1705.06190">arXiv</a></p></div></li>
+      <li><span class="yr">2017</span><div><p class="ti"><a href="https://doi.org/10.1088/2053-1583/aa6b72">Excitonic effects in the optical properties of 2D materials: An equation of motion approach</a></p><p class="au">A. J. Chaves, <b>R. M. Ribeiro</b>, T. Frederico, N. M. R. Peres</p><p class="ref"><i>2D Mater.</i> <b>4</b> (2017) 025086<a href="https://doi.org/10.1088/2053-1583/aa6b72">DOI</a><a href="https://arxiv.org/abs/1704.00975">arXiv</a></p></div></li>
+      <li><span class="yr">2016</span><div><p class="ti"><a href="https://doi.org/10.1103/PhysRevB.93.235403">Multiple negative differential conductance regions and inelastic phonon assisted tunneling in graphene/h-BN/graphene structures</a></p><p class="au">B. Amorim, <b>R. M. Ribeiro</b>, N. M. R. Peres</p><p class="ref"><i>Phys. Rev. B</i> <b>93</b> (2016) 235403<a href="https://doi.org/10.1103/PhysRevB.93.235403">DOI</a><a href="https://arxiv.org/abs/1603.04446">arXiv</a></p></div></li>
+      <li><span class="yr">2015</span><div><p class="ti"><a href="https://doi.org/10.1021/ar500303m">Electronic Structure and Optical Signatures of Semiconducting Transition Metal Dichalcogenide Nanosheets</a></p><p class="au">Weijie Zhao, <b>Ricardo Mendes Ribeiro</b>, Goki Eda</p><p class="ref"><i>Acc. Chem. Res.</i> <b>48</b> (2015) 91<a href="https://doi.org/10.1021/ar500303m">DOI</a></p></div></li>
+      <li><span class="yr">2014</span><div><p class="ti"><a href="https://doi.org/10.1088/0953-8984/26/39/395301">Optical conductivity of ABA stacked graphene trilayer: mid-IR resonance due to band nesting</a></p><p class="au">Z. Rashidian, Y. Bludov, <b>R. M. Ribeiro</b>, N. M. R. Peres, M. I. Vasilevskiy</p><p class="ref"><i>J. Phys.: Condens. Matter</i> <b>26</b> (2014) 395301<a href="https://doi.org/10.1088/0953-8984/26/39/395301">DOI</a><a href="https://arxiv.org/abs/1402.7218">arXiv</a></p></div></li>
+      <li><span class="yr">2014</span><div><p class="ti"><a href="https://doi.org/10.1038/ncomms5543">Photocarrier relaxation pathway in two-dimensional semiconducting transition metal dichalcogenides</a></p><p class="au">D. Kozawa, R. Kumar, A. Carvalho, K. K. Amara, W. Zhao, S. Wang, M. Toh, <b>R. M. Ribeiro</b>, A. H. Castro Neto, K. Matsuda, G. Eda</p><p class="ref"><i>Nat. Commun.</i> <b>5</b> (2014) 4543<a href="https://doi.org/10.1038/ncomms5543">DOI</a><a href="https://arxiv.org/abs/1402.0286">arXiv</a></p></div></li>
+      <li><span class="yr">2013</span><div><p class="ti"><a href="https://doi.org/10.1021/nl403270k">Origin of indirect optical transitions in few-layer MoS<sub>2</sub>, WS<sub>2</sub> and WSe<sub>2</sub></a></p><p class="au">Weijie Zhao, <b>R. M. Ribeiro</b>, Minglin Toh, Alexandra Carvalho, Christian Kloc, A. H. Castro Neto, Goki Eda</p><p class="ref"><i>Nano Lett.</i> <b>13</b> (2013) 5627<a href="https://doi.org/10.1021/nl403270k">DOI</a><a href="https://arxiv.org/abs/1309.0923">arXiv</a></p></div></li>
+      <li><span class="yr">2013</span><div><p class="ti"><a href="https://doi.org/10.1103/PhysRevB.88.115205">Band nesting and the optical response of two-dimensional semiconducting transition metal dichalcogenides</a></p><p class="au">A. Carvalho, <b>R. M. Ribeiro</b>, A. H. Castro Neto</p><p class="ref"><i>Phys. Rev. B</i> <b>88</b> (2013) 115205<a href="https://doi.org/10.1103/PhysRevB.88.115205">DOI</a><a href="https://arxiv.org/abs/1305.6672">arXiv</a></p></div></li>
+      <li><span class="yr">2013</span><div><p class="ti"><a href="https://doi.org/10.1126/science.1235547">Strong Light-Matter Interactions in Heterostructures of Atomically Thin Films</a></p><p class="au">L. Britnell, <b>R. M. Ribeiro</b>, A. Eckmann, R. Jalil, B. D. Belle, A. Mishchenko, Y.-J. Kim, R. V. Gorbachev, T. Georgiou, S. V. Morozov, A. N. Grigorenko, A. K. Geim, C. Casiraghi, A. H. Castro Neto, K. S. Novoselov</p><p class="ref"><i>Science</i> <b>340</b> (2013) 1311<a href="https://doi.org/10.1126/science.1235547">DOI</a></p></div></li>
+      <li><span class="yr">2012</span><div><p class="ti"><a href="https://doi.org/10.1103/PhysRevB.86.115430">Enhanced Optical Dichroism of Graphene Nanoribbons</a></p><p class="au">F. Hipolito, A. J. Chaves, <b>R. M. Ribeiro</b>, M. I. Vasilevskiy, Vitor M. Pereira, N. M. R. Peres</p><p class="ref"><i>Phys. Rev. B</i> <b>86</b> (2012) 115430<a href="https://doi.org/10.1103/PhysRevB.86.115430">DOI</a><a href="https://arxiv.org/abs/1107.1509">arXiv</a></p></div></li>
+      <li><span class="yr">2012</span><div><p class="ti"><a href="https://doi.org/10.1103/PhysRevB.85.115438">Graphene-based photodetector with two cavities</a></p><p class="au">Aires Ferreira, N. M. R. Peres, <b>R. M. Ribeiro</b>, T. Stauber</p><p class="ref"><i>Phys. Rev. B</i> <b>85</b> (2012) 115438<a href="https://doi.org/10.1103/PhysRevB.85.115438">DOI</a><a href="https://arxiv.org/abs/1201.3175">arXiv</a></p></div></li>
+      <li><span class="yr">2011</span><div><p class="ti"><a href="https://doi.org/10.1103/PhysRevB.84.155435">Zigzag graphene nanoribbon edge reconstruction with Stone-Wales defects</a></p><p class="au">J. N. B. Rodrigues, P. A. D. Gonçalves, N. F. G. Rodrigues, <b>R. M. Ribeiro</b>, J. M. B. Lopes dos Santos, N. M. R. Peres</p><p class="ref"><i>Phys. Rev. B</i> <b>84</b> (2011) 155435<a href="https://doi.org/10.1103/PhysRevB.84.155435">DOI</a><a href="https://arxiv.org/abs/1107.4779">arXiv</a></p></div></li>
+      <li><span class="yr">2011</span><div><p class="ti"><a href="https://doi.org/10.1166/jnn.2011.3486">Reactive Pulsed-DC Sputtered Nb-Doped VO<sub>2</sub> Coatings for Smart Thermochromic Windows with Active Solar Control</a></p><p class="au">C. Batista, J. Carneiro, <b>R. M. Ribeiro</b>, V. Teixeira</p><p class="ref"><i>J. Nanosci. Nanotechnol.</i> <b>11</b> (2011) 9042<a href="https://doi.org/10.1166/jnn.2011.3486">DOI</a></p></div></li>
+      <li><span class="yr">2011</span><div><p class="ti"><a href="https://doi.org/10.1103/PhysRevB.83.235312">Stability of boron nitride bilayers: Ground state energies, interlayer distances, and tight-binding description</a></p><p class="au"><b>R. M. Ribeiro</b>, N. M. R. Peres</p><p class="ref"><i>Phys. Rev. B</i> <b>83</b> (2011) 235312<a href="https://doi.org/10.1103/PhysRevB.83.235312">DOI</a><a href="https://arxiv.org/abs/1101.3950">arXiv</a></p></div></li>
+      <li><span class="yr">2011</span><div><p class="ti"><a href="https://doi.org/10.1186/1556-276X-6-301">Synthesis and Characterization of VO<sub>2</sub>-based Thermochromic Thin Films for Energy-Efficient Windows</a></p><p class="au">Carlos Batista, <b>Ricardo M. Ribeiro</b>, Vasco Teixeira</p><p class="ref"><i>Nanoscale Res. Lett.</i> <b>6</b> (2011) 301<a href="https://doi.org/10.1186/1556-276X-6-301">DOI</a></p></div></li>
+      <li><span class="yr">2011</span><div><p class="ti"><a href="https://doi.org/10.1179/175355511X12941605982307">Pulsed DC reactive magnetron sputtering of vanadium dioxide thermochromic thin films</a></p><p class="au">Carlos Batista, <b>Ricardo M. Ribeiro</b>, Vasco Teixeira</p><p class="ref"><i>Mater. Technol.</i> <b>26</b> (2011) 35<a href="https://doi.org/10.1179/175355511X12941605982307">DOI</a></p></div></li>
+      <li><span class="yr">2010</span><div><p class="ti"><a href="https://doi.org/10.1209/0295-5075/92/67001">Optical properties of strained graphene</a></p><p class="au">Vitor M. Pereira, <b>R. M. Ribeiro</b>, N. M. R. Peres, A. H. Castro Neto</p><p class="ref"><i>EPL</i> <b>92</b> (2010) 67001<a href="https://doi.org/10.1209/0295-5075/92/67001">DOI</a><a href="https://arxiv.org/abs/1012.0127">arXiv</a></p></div></li>
+      <li><span class="yr">2010</span><div><p class="ti"><a href="https://doi.org/10.1103/PhysRevLett.105.055501">Excitonic effects in the optical conductivity of gated graphene</a></p><p class="au">N. M. R. Peres, <b>R. M. Ribeiro</b>, A. H. Castro Neto</p><p class="ref"><i>Phys. Rev. Lett.</i> <b>105</b> (2010) 055501<a href="https://doi.org/10.1103/PhysRevLett.105.055501">DOI</a><a href="https://arxiv.org/abs/1002.0464">arXiv</a></p></div></li>
+      <li><span class="yr">2010</span><div><p class="ti"><a href="https://doi.org/10.1002/pssc.200983384">Ab-initio Modeling of a-Si and a-Si:H</a></p><p class="au"><b>Ricardo M. Ribeiro</b>, Vítor J. B. Torres, Mikhail I. Vasilevskiy, André Barros, Patrick R. Briddon</p><p class="ref"><i>Phys. Status Solidi C</i> <b>7</b> (2010) 1432<a href="https://doi.org/10.1002/pssc.200983384">DOI</a></p></div></li>
+      <li><span class="yr">2009</span><div><p class="ti"><a href="https://doi.org/10.1088/1367-2630/11/9/095002">Focus on Graphene</a></p><p class="au">N. M. R. Peres, <b>R. M. Ribeiro</b></p><p class="ref"><i>New J. Phys.</i> <b>11</b> (2009) 095002<a href="https://doi.org/10.1088/1367-2630/11/9/095002">DOI</a></p></div></li>
+      <li><span class="yr">2009</span><div><p class="ti"><a href="https://doi.org/10.1088/1367-2630/11/11/115002">Strained graphene: tight-binding and density functional calculations</a></p><p class="au"><b>R. M. Ribeiro</b>, Vitor M. Pereira, N. M. R. Peres, P. R. Briddon, A. H. Castro Neto</p><p class="ref"><i>New J. Phys.</i> <b>11</b> (2009) 115002<a href="https://doi.org/10.1088/1367-2630/11/11/115002">DOI</a></p></div></li>
+      <li><span class="yr">2009</span><div><p class="ti"><a href="https://doi.org/10.1103/PhysRevB.79.155442">Scanning Tunneling Microscopy currents on locally disordered graphene</a></p><p class="au">N. M. R. Peres, Shan-Wen Tsai, J. E. Santos, <b>R. M. Ribeiro</b></p><p class="ref"><i>Phys. Rev. B</i> <b>79</b> (2009) 155442<a href="https://doi.org/10.1103/PhysRevB.79.155442">DOI</a><a href="https://arxiv.org/abs/0904.3189">arXiv</a></p></div></li>
+      <li><span class="yr">2009</span><div><p class="ti"><a href="https://doi.org/10.1103/PhysRevB.79.045421">Distortion of the perfect lattice structure in bilayer graphene</a></p><p class="au">Vitor M. Pereira, <b>R. M. Ribeiro</b>, N. M. R. Peres, A. H. Castro Neto</p><p class="ref"><i>Phys. Rev. B</i> <b>79</b> (2009) 045421<a href="https://doi.org/10.1103/PhysRevB.79.045421">DOI</a><a href="https://arxiv.org/abs/0809.5071">arXiv</a></p></div></li>
+      <li><span class="yr">2008</span><div><p class="ti"><a href="https://doi.org/10.1103/PhysRevB.78.075442">Inducing energy gaps in monolayer and bilayer graphene: Local density approximation calculations</a></p><p class="au"><b>R. M. Ribeiro</b>, N. M. R. Peres, J. Coutinho, P. R. Briddon</p><p class="ref"><i>Phys. Rev. B</i> <b>78</b> (2008) 075442<a href="https://doi.org/10.1103/PhysRevB.78.075442">DOI</a><a href="https://arxiv.org/abs/0804.2751">arXiv</a></p></div></li>
+      <li><span class="yr">2008</span><div><p class="ti"><a href="https://doi.org/10.1016/j.tsf.2007.03.162">The mesoscopic modelling of multilayered polymer diodes</a></p><p class="au"><b>R. M. Ribeiro</b></p><p class="ref"><i>Thin Solid Films</i> <b>516</b> (2008) 1588–1593<a href="https://doi.org/10.1016/j.tsf.2007.03.162">DOI</a></p></div></li>
+      <li><span class="yr">2006</span><div><p class="ti"><a href="https://doi.org/10.1103/PhysRevB.74.035430"><i>Ab initio</i> study of CsI and its surface</a></p><p class="au"><b>R. M. Ribeiro</b>, J. Coutinho, V. J. B. Torres, R. Jones, S. J. Sque, S. Öberg, M. J. Shaw, P. R. Briddon</p><p class="ref"><i>Phys. Rev. B</i> <b>74</b> (2006) 035430<a href="https://doi.org/10.1103/PhysRevB.74.035430">DOI</a><a href="https://hdl.handle.net/1822/5428">RepositóriUM</a></p></div></li>
+      <li><span class="yr">2006</span><div><p class="ti"><a href="https://doi.org/10.1016/j.surfcoat.2005.10.011">Evaluation of Laser-Glazed Plasma-Sprayed Thermal Barrier Coatings under High Temperature Exposure to Molten Salts</a></p><p class="au">C. Batista, A. Portinha, <b>R. M. Ribeiro</b>, V. Teixeira, C. R. Oliveira</p><p class="ref"><i>Surf. Coat. Technol.</i> <b>200</b> (2006) 6783–6791<a href="https://doi.org/10.1016/j.surfcoat.2005.10.011">DOI</a><a href="https://hdl.handle.net/1822/5260">RepositóriUM</a></p></div></li>
+      <li><span class="yr">2006</span><div><p class="ti"><a href="https://doi.org/10.1016/j.surfcoat.2004.10.134">Morphological and Microstructural Characterization of Laser-Glazed Plasma-Sprayed Thermal Barrier Coatings</a></p><p class="au">C. Batista, A. Portinha, <b>R. M. Ribeiro</b>, V. Teixeira, M. F. Costa, C. R. Oliveira</p><p class="ref"><i>Surf. Coat. Technol.</i> <b>200</b> (2006) 2929–2937<a href="https://doi.org/10.1016/j.surfcoat.2004.10.134">DOI</a><a href="https://hdl.handle.net/1822/5261">RepositóriUM</a></p></div></li>
+      <li><span class="yr">2005</span><div><p class="ti"><a href="https://doi.org/10.1016/j.apsusc.2005.01.047">Surface Laser-Glazing of Plasma-Sprayed Thermal Barrier Coatings</a></p><p class="au">C. Batista, A. Portinha, <b>R. M. Ribeiro</b>, V. Teixeira, M. F. Costa, C. R. Oliveira</p><p class="ref"><i>Appl. Surf. Sci.</i> <b>247</b> (2005) 313–319<a href="https://doi.org/10.1016/j.apsusc.2005.01.047">DOI</a><a href="https://hdl.handle.net/1822/5262">RepositóriUM</a></p></div></li>
+    </ul>
+    <details>
+      <summary>Other publications <span>1994–2013 · 17 publications</span></summary>
+      <ul class="pubs">
+      <li><span class="yr">2013</span><div><p class="ti"><a href="https://doi.org/10.4028/www.scientific.net/MSF.730-732.251">Vanadium Oxide Thin Films Synthesized by Reactive Ion Beam Sputter Deposition: Influence of Processing Parameters</a></p><p class="au">Carlos Batista, <b>Ricardo M. Ribeiro</b>, Vasco Teixeira</p><p class="ref"><i>Mater. Sci. Forum</i> <b>730–732</b> (2013) 251–256<a href="https://doi.org/10.4028/www.scientific.net/MSF.730-732.251">DOI</a></p></div></li>
+      <li><span class="yr">2010</span><div><p class="ti"><a href="https://doi.org/10.1166/jnn.2010.1873">Synthesis and Characterization of V<sub>1−x</sub>Mo<sub>x</sub>O<sub>2</sub> Thermochromic Coatings with Reduced Transition Temperatures</a></p><p class="au">Carlos Batista, Vasco Teixeira, <b>Ricardo M. Ribeiro</b></p><p class="ref"><i>J. Nanosci. Nanotechnol.</i> <b>10</b> (2010) 1393–1397<a href="https://doi.org/10.1166/jnn.2010.1873">DOI</a></p></div></li>
+      <li><span class="yr">2009</span><div><p class="ti"><a href="https://doi.org/10.1166/jnn.2009.M36">DC Sputtered W-Doped VO<sub>2</sub> Thermochromic Thin Films for Smart Windows with Active Solar Control</a></p><p class="au">C. Batista, <b>R. M. Ribeiro</b>, J. Carneiro, V. Teixeira</p><p class="ref"><i>J. Nanosci. Nanotechnol.</i> <b>9</b> (2009) 4220–4226<a href="https://doi.org/10.1166/jnn.2009.M36">DOI</a></p></div></li>
+      <li><span class="yr">2008</span><div><p class="ti"><a href="https://doi.org/10.1117/1.2946698">Microtopographic inspection of laser-glazed thermal barrier coatings</a></p><p class="au">Manuel F. Costa, C. Batista, A. Portinha, Vasco M. Teixeira, C. R. Oliveira, <b>Ricardo Mendes Ribeiro</b></p><p class="ref"><i>Opt. Eng.</i> <b>47</b> (2008)<a href="https://doi.org/10.1117/1.2946698">DOI</a></p></div></li>
+      <li><span class="yr">2004</span><div><p class="ti"><a href="https://doi.org/10.1016/j.apsusc.2004.05.168">Effect of molecular properties on the performance of polymer light-emitting diodes</a></p><p class="au">Marta M. D. Ramos, A. M. Almeida, Helena M. G. Correia, <b>R. Mendes Ribeiro</b>, A. M. Stoneham</p><p class="ref"><i>Appl. Surf. Sci.</i> <b>238</b> (2004) 438–443<a href="https://doi.org/10.1016/j.apsusc.2004.05.168">DOI</a></p></div></li>
+      <li><span class="yr">2004</span><div><p class="ti"><a href="https://doi.org/10.1016/j.apsusc.2004.05.158">Mesoscopic modelling of the interaction of infrared lasers with composite materials: an application to human dental enamel</a></p><p class="au">A. Vila Verde, Marta M. D. Ramos, Marshall Stoneham, <b>R. Mendes Ribeiro</b></p><p class="ref"><i>Appl. Surf. Sci.</i> <b>238</b> (2004) 410–414<a href="https://doi.org/10.1016/j.apsusc.2004.05.158">DOI</a></p></div></li>
+      <li><span class="yr">2004</span><div><p class="ti"><a href="https://doi.org/10.1016/j.synthmet.2004.05.032">Mesoscopic modelling of bipolar charge evolution in CN-PPV LEDs</a></p><p class="au">Marta M. D. Ramos, Helena M. G. Correia, <b>R. Mendes Ribeiro</b>, A. M. Stoneham</p><p class="ref"><i>Synth. Met.</i> <b>147</b> (2004) 281–286<a href="https://doi.org/10.1016/j.synthmet.2004.05.032">DOI</a></p></div></li>
+      <li><span class="yr">2004</span><div><p class="ti"><a href="https://doi.org/10.1016/j.tsf.2003.11.082">Mesoscopic modelling of enamel interaction with mid-infrared sub-ablative laser pulses</a></p><p class="au">A. Vila Verde, Marta M. D. Ramos, <b>R. Mendes Ribeiro</b>, Marshall Stoneham</p><p class="ref"><i>Thin Solid Films</i> <b>453–454</b> (2004) 89–93<a href="https://doi.org/10.1016/j.tsf.2003.11.082">DOI</a></p></div></li>
+      <li><span class="yr">2003</span><div><p class="ti"><a href="https://doi.org/10.1117/12.472874">Modeling of the human enamel laser ablation process at the mesoscopic scale</a></p><p class="au">Ana C. Vila Verde, Marta M. D. Ramos, <b>Ricardo Mendes Ribeiro</b>, Marshall Stoneham</p><p class="ref"><i>Proc. SPIE</i> <b>4950</b> (2003) 72<a href="https://doi.org/10.1117/12.472874">DOI</a></p></div></li>
+      <li><span class="yr">2003</span><div><p class="ti"><a href="https://doi.org/10.1117/12.531216">Microtopographic inspection of laser processed titanium thin coatings</a></p><p class="au">Manuel F. M. Costa, Vasco M. Teixeira, <b>Ricardo Mendes Ribeiro</b></p><p class="ref"><i>Proc. SPIE</i> <b>4829</b> (2003) 801<a href="https://doi.org/10.1117/12.531216">DOI</a></p></div></li>
+      <li><span class="yr">2002</span><div><p class="ti"><a href="https://doi.org/10.1088/0953-8984/14/42/304">Understanding electron flow in conducting polymer films: injection, mobility, recombination and mesostructure</a></p><p class="au">A. M. Stoneham, M. M. D. Ramos, A. M. Almeida, H. M. G. Correia, <b>R. M. Ribeiro</b>, H. Ness, A. J. Fisher</p><p class="ref"><i>J. Phys.: Condens. Matter</i> <b>14</b> (2002) 9877–9898<a href="https://doi.org/10.1088/0953-8984/14/42/304">DOI</a></p></div></li>
+      <li><span class="yr">2002</span><div><p class="ti">Mesoscopic study of the electronic properties of thin polymer films</p><p class="au"><b>R. M. Ribeiro</b>, M. M. D. Ramos, A. M. Almeida, H. M. G. Correia, J. Silva, A. M. Stoneham</p><p class="ref"><i>Mater. Res. Soc. Symp. Proc.</i> <b>744</b> (2002) 549–554</p></div></li>
+      <li><span class="yr">2002</span><div><p class="ti"><a href="https://doi.org/10.1002/1521-3900(200205)181:1%3C479::AID-MASY479%3E3.0.CO;2-S">Electronic properties of conjugated polymers studied by quantum molecular dynamics simulations</a></p><p class="au">António M. Almeida, Marta M. D. Ramos, <b>Ricardo M. Ribeiro</b></p><p class="ref"><i>Macromol. Symp.</i> <b>181</b> (2002) 479–484<a href="https://doi.org/10.1002/1521-3900(200205)181:1%3C479::AID-MASY479%3E3.0.CO;2-S">DOI</a></p></div></li>
+      <li><span class="yr">1999</span><div><p class="ti"><a href="https://doi.org/10.1007/s003399900249">The mesoscopic modeling of laser ablation</a></p><p class="au">A. M. Stoneham, M. M. D. Ramos, <b>R. M. Ribeiro</b></p><p class="ref"><i>Appl. Phys. A</i> <b>69</b> (1999) S81–S86<a href="https://doi.org/10.1007/s003399900249">DOI</a></p></div></li>
+      <li><span class="yr">1998</span><div><p class="ti">Mesoscopic model for the laser-target interaction</p><p class="au"><b>R. Mendes Ribeiro</b>, Marta M. D. Ramos, A. M. Stoneham</p><p class="ref"><i>Mater. Res. Soc. Symp. Proc.</i> <b>526</b> (1998) 21–26</p></div></li>
+      <li><span class="yr">1997</span><div><p class="ti">Modelling of surface evaporation by laser ablation</p><p class="au"><b>R. M. Ribeiro</b>, M. M. D. Ramos, A. M. Stoneham, J. M. C. Pires</p><p class="ref"><i>Appl. Surf. Sci.</i> <b>109–110</b> (1997) 158–161</p></div></li>
+      <li><span class="yr">1994</span><div><p class="ti">Effects of deposition parameters on the structure, morphology and chemical composition of PLZT thin films</p><p class="au"><b>R. M. Ribeiro</b>, M. J. M. Gomes, E. de Matos Gomes, J. A. Ferreira, P. L. Q. Mantas, J. L. Baptista, M. M. R. R. Costa</p><p class="ref"><i>Mater. Res. Soc. Symp. Proc.</i> <b>341</b> (1994) 303–308</p></div></li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Research projects</h2>
+    <p class="intro">Projects with external financing.</p>
+    <ul class="pubs proj">
+      <li><span class="when">since Jan 2022</span><div><p class="ti">QUEST2D – Excitations in quantum 2D materials</p><p class="au">Ref. PTDC-FIS-MAC-2045/2021</p></div></li>
+      <li><span class="when">2013 – 2023</span><div><p class="ti">Graphene Flagship – Graphene-Driven Revolutions in ICT and Beyond</p><p class="au">Ref. No. 785219; POCI-01-0145-FEDER028114 · Funding: European Commission</p></div></li>
+      <li><span class="when">15 Jul 2018 – 14 Jul 2021</span><div><p class="ti">Non Linear Optical Properties of Layered Materials</p><p class="au">Ref. PTDC/FIS-MAC/28887/2017</p></div></li>
+      <li><span class="when">Jul 2018 – Jun 2021</span><div><p class="ti">GraphSens – Mid- and Far-Infrared Biosensing with Graphene</p><p class="au">Ref. PTDC/FIS-MAC/28114/2017 · Funding: Fundação para a Ciência e a Tecnologia (FCT)</p></div></li>
+      <li><span class="when">Jul 2016 – Jun 2019</span><div><p class="ti">Large area two dimensional heterostructures for photodetectors<span class="tag">Coordinator</span></p><p class="au">Ref. PTDC/FIS-NAN/3668/2014 · Funding: Fundação para a Ciência e a Tecnologia (FCT)</p></div></li>
+      <li><span class="when">2013 – 2015</span><div><p class="ti">MATEPRO: Optimizing materials and processes</p><p class="au">Funding: Innovation Agency of Portugal (ADI), ON2 Programme</p></div></li>
+      <li><span class="when">Jan 2014 – Jun 2015</span><div><p class="ti">SeARCH-ON2: Requalificação de infraestruturas de HPC da UMinho</p><p class="au">Funding: Innovation Agency of Portugal (ADI), ON2 Programme</p></div></li>
+      <li><span class="when">Feb 2011 – Jul 2014</span><div><p class="ti">Functional Structuring, Inter-particle Interaction and Energy Transfer in Ensembles of Nanocrystal Quantum Dots</p><p class="au">Ref. PTDC/FIS/113199/2009 · Funding: Fundação para a Ciência e a Tecnologia (FCT)</p></div></li>
+      <li><span class="when">Oct 2005 – Sep 2006</span><div><p class="ti">DeCsI – Degradation of RICH CsI Detectors<span class="tag">Coordinator</span></p><p class="au">Ref. POCI/FP/63442/2005 · Funding: Fundação para a Ciência e a Tecnologia (FCT)</p></div></li>
+      <li><span class="when">Sep 2003 – Aug 2006</span><div><p class="ti">Computational Nanophysics: Nanoscale modelling of metals, semiconductors and organic materials</p><p class="au">Ref. POCTI/CTM/41574/2001 · Funding: Fundação para a Ciência e a Tecnologia (FCT)</p></div></li>
+      <li><span class="when">Nov 2003 – Feb 2006</span><div><p class="ti">SURFLAS – Modelização e Tratamento de Superfícies Cerâmicas por Laser<span class="tag">Coordinator</span></p><p class="au">Ref. POCTI/CTM/44590/2002 · Funding: Fundação para a Ciência e a Tecnologia (FCT)</p></div></li>
+      <li><span class="when"></span><div><p class="ti">SeARCH – Services and Advanced Research Computing with HTC/HPC clusters</p><p class="au">Ref. CONC-REEQ/443/2005 · Funding: Fundação para a Ciência e a Tecnologia (FCT)</p></div></li>
+      <li><span class="when">Mar 2002 – Feb 2005</span><div><p class="ti">Optimisation of minimal invasive dental laser ablation by mesoscopic modelling</p><p class="au">Ref. POCTI/ESP/37944/2001 · Funding: Fundação para a Ciência e a Tecnologia (FCT)</p></div></li>
+      <li><span class="when">Jan 1996</span><div><p class="ti">Novos Métodos de Modelização de Processos em Superfícies</p><p class="au">Ref. PBIC/C/FIS/2151/95 · Funding: Junta Nacional de Investigação Científica e Tecnológica (JNICT)</p></div></li>
+      <li><span class="when">Jan 1993 – Jul 1994</span><div><p class="ti">Filmes Finos Ferroeléctricos</p><p class="au">Ref. PBIC/C/CTM/1433/92 · Funding: Junta Nacional de Investigação Científica e Tecnológica (JNICT)</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="affiliations" class="tinted">
+  <div class="wrap">
+    <h2>Affiliations</h2>
+    <div class="cols" style="margin-top:28px">
+      <div>
+        <h3>Member of</h3>
+        <ul class="aff">
+        <li><a href="https://www.cf-um-up.pt/">Centro de Física das Universidades do Minho e do Porto (CF-UM-UP)</a></li>
+        <li><a href="https://www.iop.org/">Institute of Physics</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Formerly</h3>
+        <ul class="aff">
+        <li>Graphene Research Centre, National University of Singapore <small>· visiting associate professor</small></li>
+        <li><a href="https://inl.int/">International Iberian Nanotechnology Laboratory (INL)</a></li>
+        <li>Complexity and Electronic Properties Group</li>
+        <li><a href="https://www.mrs.org/">Materials Research Society</a></li>
+        <li><a href="https://www.aps.org/">American Physical Society</a></li>
+        <li>QuantaLab</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Ricardo Mendes Ribeiro 2022–2026 · <a href="../">← Home page</a></span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+</body>
+</html>

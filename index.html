@@ -160,6 +160,39 @@
     .list li { grid-template-columns: 92px 1fr; gap: 10px; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .card { transition: none; } }
+
+  /* Página de investigação */
+  .pagehead { background: var(--navy); color: #fff; }
+  .pagehead .wrap { padding-top: 56px; padding-bottom: 56px; }
+  .pagehead h1 { font-size: clamp(34px, 5vw, 48px); margin-bottom: 14px; }
+  .pagehead p { margin: 0; color: #d9e2ea; max-width: 40em; }
+  .pagehead a { color: #fff; }
+  .subnav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .subnav a { padding: 7px 14px; border: 1.5px solid rgba(255,255,255,.4); border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 16px; }
+  .subnav a:hover { background: var(--gold); border-color: var(--gold); color: var(--navy); }
+  .pubs { list-style: none; margin: 0; padding: 0; }
+  .pubs > li { display: grid; grid-template-columns: 64px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .pubs .yr { font: 700 17px/1.5 var(--sans); color: var(--slate); font-variant-numeric: tabular-nums; }
+  .pubs .ti { font-weight: 600; color: var(--navy); line-height: 1.4; margin: 0 0 4px; }
+  .pubs a.ti, .pubs .ti a { color: var(--link); text-decoration: none; }
+  .pubs .ti a:hover { text-decoration: underline; }
+  .pubs .au { margin: 0 0 3px; font-size: 16px; color: var(--muted); line-height: 1.45; }
+  .pubs .au b { color: var(--ink); font-weight: 600; }
+  .pubs .ref { margin: 0; font-size: 16px; line-height: 1.45; }
+  .pubs .ref a { font-size: 14px; font-weight: 600; margin-left: 8px; padding: 1px 8px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; background: #fff; white-space: nowrap; }
+  .pubs .ref a:hover { border-color: var(--link); }
+  details .pubs > li:last-child { border-bottom: 0; }
+  .pubs .when { font-size: 15px; line-height: 1.5; color: var(--muted); padding-top: 2px; }
+  .pubs.proj > li { grid-template-columns: 150px 1fr; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--gold); color: var(--navy); padding: 1px 8px; border-radius: 4px; margin-left: 8px; vertical-align: 2px; }
+  .aff { list-style: none; padding: 0; margin: 0; }
+  .aff li { padding: 9px 0; border-bottom: 1px solid var(--line); }
+  .aff small { color: var(--muted); font-size: 15px; }
+  @media (max-width: 860px) {
+    .pubs > li { grid-template-columns: 48px 1fr; gap: 10px; }
+    .pubs.proj > li { grid-template-columns: 1fr; gap: 2px; }
+  }
+  .pubs .ref b { margin-left: 2px; }
 </style>
 </head>
 <body>
@@ -225,8 +258,8 @@
           <li>Cálculo de propriedades ópticas e electrónicas de materiais</li>
         </ul>
         <ul class="links">
-          <li><a href="http://hawk.fisica.uminho.pt/ricardo-ribeiro/research.html">Lista resumida de publicações científicas</a></li>
-          <li><a href="http://hawk.fisica.uminho.pt/ricardo-ribeiro/projects.html">Lista de projectos científicos</a></li>
+          <li><a href="investigacao/#publicacoes">Publicações científicas</a></li>
+          <li><a href="investigacao/#projectos">Projectos de investigação</a></li>
           <li><a href="https://orcid.org/0000-0002-1485-6809">ORCID 0000-0002-1485-6809</a></li>
           <li><a href="https://ricardoribeiro-2020.github.io/berry/">Projecto berry</a></li>
           <li><a href="https://www.cf-um-up.pt/">Centro de Física das Universidades do Minho e do Porto (CF-UM-UP)</a></li>
