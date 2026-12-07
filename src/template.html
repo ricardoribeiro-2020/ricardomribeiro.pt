@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ricardo Mendes Ribeiro — Física, investigação e divulgação de ciência</title>
+<meta name="description" content="Ricardo Mendes Ribeiro, Professor Associado com Agregação no Departamento de Física da Universidade do Minho. Investigação em física teórica do estado sólido e materiais bidimensionais; divulgação de ciência em podcast, rádio e YouTube.">
+<meta property="og:title" content="Ricardo Mendes Ribeiro">
+<meta property="og:description" content="Física teórica do estado sólido, materiais bidimensionais e divulgação de ciência.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.ricardomribeiro.pt/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f3447'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23f2b705'%3ERR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1c2630;
+    --muted: #5b6875;
+    --navy: #1f3447;
+    --slate: #576c7e;      /* cor do tema do site actual */
+    --link: #2c5d85;
+    --gold: #f2b705;       /* amarelo do cabeçalho actual */
+    --paper: #ffffff;
+    --tint: #f4f6f8;
+    --line: #dfe4e9;
+    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --sans: "Source Sans 3", "Open Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { margin: 0; font: 400 18px/1.6 var(--sans); color: var(--ink); background: var(--paper); -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--navy); }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 3px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  .skip { position: absolute; left: -999px; }
+  .skip:focus { left: 12px; top: 12px; background: #fff; padding: 8px 12px; z-index: 20; }
+
+  /* Barra de navegação */
+  .nav { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 60px; }
+  .brand { font: 700 20px/1 var(--serif); color: var(--navy); text-decoration: none; white-space: nowrap; }
+  .nav ul { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; overflow-x: auto; }
+  .nav li a { display: block; padding: 8px 12px; border-radius: 6px; font-weight: 600; font-size: 16px; color: var(--ink); text-decoration: none; white-space: nowrap; }
+  .nav li a:hover { background: var(--tint); color: var(--navy); }
+
+  /* Abertura */
+  .hero { background: var(--navy); color: #fff; }
+  .hero .wrap { display: grid; grid-template-columns: 1fr 300px; gap: 56px; align-items: center; padding-top: 72px; padding-bottom: 72px; }
+  .eyebrow { font-size: 14px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin: 0 0 14px; }
+  h1 { font: 700 clamp(38px, 6vw, 58px)/1.08 var(--serif); margin: 0 0 18px; letter-spacing: -.01em; }
+  .hero p.lead { font-size: 21px; line-height: 1.5; color: #d9e2ea; margin: 0 0 30px; max-width: 34em; }
+  .hero p.lead a { color: #fff; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 8px; font-weight: 700; font-size: 17px; text-decoration: none; border: 2px solid transparent; }
+  .btn.primary { background: var(--gold); color: var(--navy); }
+  .btn.primary:hover { background: #ffc91f; color: var(--navy); }
+  .btn.ghost { border-color: rgba(255,255,255,.45); color: #fff; }
+  .btn.ghost:hover { border-color: #fff; color: #fff; }
+  .portrait { border-radius: 14px; aspect-ratio: 4/5; object-fit: cover; width: 100%; box-shadow: 14px 14px 0 var(--gold); }
+
+  /* Secções */
+  section { padding: 76px 0; }
+  section.tinted { background: var(--tint); }
+  h2 { font: 700 34px/1.2 var(--serif); color: var(--navy); margin: 0 0 8px; }
+  h2::after { content: ""; display: block; width: 56px; height: 4px; background: var(--gold); margin-top: 14px; border-radius: 2px; }
+  .intro { color: var(--muted); max-width: 40em; margin: 18px 0 36px; }
+  h3 { font: 700 21px/1.3 var(--sans); color: var(--navy); margin: 0 0 12px; }
+  .two { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: start; }
+  .prose p { margin: 0 0 16px; max-width: 38em; }
+
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 36px 0 0; padding: 0; list-style: none; }
+  .facts li { border-left: 4px solid var(--gold); padding: 4px 0 4px 16px; }
+  .facts b { display: block; font: 700 28px/1.2 var(--serif); color: var(--navy); }
+  .facts span { color: var(--muted); font-size: 16px; line-height: 1.35; display: block; }
+
+  .topics { list-style: none; padding: 0; margin: 0 0 28px; }
+  .topics li { padding: 12px 0 12px 30px; border-bottom: 1px solid var(--line); position: relative; }
+  .topics li::before { content: ""; position: absolute; left: 4px; top: 22px; width: 10px; height: 10px; border-radius: 50%; background: var(--gold); }
+  .links { list-style: none; padding: 0; margin: 0; }
+  .links li { margin: 0 0 8px; }
+  .links a { font-weight: 600; }
+  .links a::after { content: " →"; }
+  figure { margin: 0; }
+  figure img { border-radius: 12px; border: 1px solid var(--line); }
+  figcaption { font-size: 15px; color: var(--muted); margin-top: 10px; }
+
+  /* Cartões */
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: transform .15s, box-shadow .15s; }
+  a.card:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(31,52,71,.13); color: inherit; }
+  .card img { width: 100%; aspect-ratio: 2.2/1; object-fit: cover; }
+  .card .body { padding: 18px 20px 20px; }
+  .card .kind { font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--slate); margin: 0 0 4px; }
+  .card h3 { margin: 0 0 6px; }
+  .card p { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.45; }
+  .book { display: grid; grid-template-columns: 150px 1fr; gap: 28px; align-items: center; margin-top: 32px; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .book img { border-radius: 4px; box-shadow: 0 6px 18px rgba(0,0,0,.18); }
+  .book p { margin: 0 0 14px; color: var(--muted); max-width: 34em; }
+  .book .btn { background: var(--navy); color: #fff; font-size: 16px; padding: 9px 18px; }
+  .book .btn:hover { background: var(--slate); color: #fff; }
+
+  /* Listas datadas */
+  .block { margin-top: 44px; }
+  .block > header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 20px; margin-bottom: 6px; }
+  .block > header h3 { margin: 0; }
+  .block > header a { font-weight: 600; font-size: 16px; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { display: grid; grid-template-columns: 104px 1fr; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+  .list time, .list .src { color: var(--muted); font-size: 16px; font-variant-numeric: tabular-nums; padding-top: 1px; }
+  .list a { font-weight: 600; text-decoration: none; }
+  .list a:hover { text-decoration: underline; }
+  .list small { color: var(--muted); font-size: 15px; font-weight: 400; }
+  details { border-bottom: 1px solid var(--line); }
+  details > summary { cursor: pointer; padding: 13px 0; font-weight: 700; color: var(--navy); list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary::after { content: "+"; font: 400 24px/1 var(--sans); color: var(--slate); }
+  details[open] > summary::after { content: "–"; }
+  details > summary span { font-weight: 400; color: var(--muted); font-size: 16px; margin-left: auto; }
+  details .list li:last-child { border-bottom: 0; }
+  details .list { padding-bottom: 8px; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+
+  /* Sobre mim / contacto */
+  dl.meta { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 10px 20px; }
+  dl.meta dt { font-weight: 700; color: var(--navy); }
+  dl.meta dd { margin: 0; }
+  .contact { background: var(--navy); color: #fff; }
+  .contact h2 { color: #fff; }
+  .contact .two { align-items: center; }
+  .contact .email { margin: 26px 0 0; }
+  .social { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .social a { display: block; padding: 9px 16px; border: 1.5px solid rgba(255,255,255,.4); border-radius: 999px; color: #fff; text-decoration: none; font-weight: 600; font-size: 16px; }
+  .social a:hover { background: var(--gold); border-color: var(--gold); color: var(--navy); }
+  footer { background: #17283a; color: #a9b7c4; font-size: 15px; padding: 22px 0; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+  footer a { color: #d9e2ea; }
+
+  @media (max-width: 860px) {
+    body { font-size: 17px; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 40px; padding-top: 48px; padding-bottom: 56px; }
+    .portrait { max-width: 240px; order: -1; box-shadow: 10px 10px 0 var(--gold); }
+    .two, .cols { grid-template-columns: 1fr; gap: 36px; }
+    .cards { grid-template-columns: 1fr; }
+    .facts { grid-template-columns: 1fr; }
+    section { padding: 56px 0; }
+    .brand { display: none; }
+    .nav .wrap { padding: 0 12px; }
+    .book { grid-template-columns: 96px 1fr; gap: 18px; padding: 18px; }
+    .list li { grid-template-columns: 92px 1fr; gap: 10px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .card { transition: none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<nav class="nav" aria-label="Navegação principal">
+  <div class="wrap">
+    <a class="brand" href="#topo">Ricardo Mendes Ribeiro</a>
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#investigacao">Investigação</a></li>
+      <li><a href="#divulgacao">Divulgação</a></li>
+      <li><a href="#opiniao">Opinião</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="topo">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Físico · Professor · Divulgador de ciência</p>
+      <h1>Ricardo Mendes Ribeiro</h1>
+      <p class="lead">Professor Associado com Agregação no Departamento de Física da <a href="https://www.uminho.pt/PT">Universidade do Minho</a>. Investigo materiais bidimensionais, como o grafeno, e gosto de explicar a Física a quem a quiser ouvir.</p>
+      <div class="btns">
+        <a class="btn primary" href="#investigacao">Investigação</a>
+        <a class="btn ghost" href="#divulgacao">Podcast e vídeos</a>
+      </div>
+    </div>
+    <img class="portrait" src="{{portrait.jpg}}" alt="Retrato de Ricardo Mendes Ribeiro" width="387" height="484">
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section id="sobre">
+  <div class="wrap">
+    <h2>Sobre</h2>
+    <div class="prose" style="margin-top:28px">
+      <p>Sou Professor Associado com Agregação no Departamento de Física da <a href="https://www.uminho.pt/PT">Universidade do Minho</a>.</p>
+      <p>Faço investigação em Física Teórica do Estado Sólido, especialmente em materiais bi-dimensionais, como o grafeno. Sou autor de dezenas de publicações em revistas internacionais, incluindo um artigo na revista <em>Science</em> com mais de 2200 citações.</p>
+      <p>Escrevi os livros <a href="https://laisnova.com/store/F%C3%8DSICA-XXI-Introdu%C3%A7%C3%A3o-%C3%A0-F%C3%ADsica-Contempor%C3%A2nea-p257231118"><em>Física XXI</em></a> e <em>Introdução à Física Contemporânea</em>, e coordeno o projecto <a href="https://ricardoribeiro-2020.github.io/berry/">berry</a>.</p>
+      <p>Não costumo sentir-me confortável na minha zona de conforto; por isso estou sempre a sair dela.</p>
+    </div>
+    <ul class="facts">
+      <li><b>2200+</b><span>citações de um artigo na revista <em>Science</em></span></li>
+      <li><b>2 livros</b><span>de introdução à Física Contemporânea</span></li>
+      <li><b>4 temporadas</b><span>do programa de rádio Comunicar Ciência</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="investigacao" class="tinted">
+  <div class="wrap">
+    <h2>Investigação científica</h2>
+    <p class="intro">Física teórica do estado sólido, com cálculos de primeiros princípios das propriedades de novos materiais.</p>
+    <div class="two">
+      <div>
+        <ul class="topics">
+          <li>Grafeno e outros materiais bidimensionais</li>
+          <li>Teoria do Funcional da Densidade (DFT)</li>
+          <li>Cálculo de propriedades ópticas e electrónicas de materiais</li>
+        </ul>
+        <ul class="links">
+          <li><a href="http://hawk.fisica.uminho.pt/ricardo-ribeiro/research.html">Lista resumida de publicações científicas</a></li>
+          <li><a href="http://hawk.fisica.uminho.pt/ricardo-ribeiro/projects.html">Lista de projectos científicos</a></li>
+          <li><a href="https://orcid.org/0000-0002-1485-6809">ORCID 0000-0002-1485-6809</a></li>
+          <li><a href="https://ricardoribeiro-2020.github.io/berry/">Projecto berry</a></li>
+          <li><a href="https://www.cf-um-up.pt/">Centro de Física das Universidades do Minho e do Porto (CF-UM-UP)</a></li>
+        </ul>
+      </div>
+      <figure>
+        <img src="{{graphene.jpg}}" alt="Rede hexagonal de átomos com superfícies de densidade electrónica calculadas" width="815" height="494">
+        <figcaption>Densidade electrónica calculada numa rede hexagonal.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="divulgacao">
+  <div class="wrap">
+    <h2>Divulgação de ciência</h2>
+    <p class="intro">Podcast, canais de YouTube, rádio e livros para levar a Física a toda a gente.</p>
+
+    <div class="cards">
+      <a class="card" href="https://creators.spotify.com/pod/show/ricardomendesribeiro">
+        <img src="{{podcast.jpg}}" alt="Capa do podcast Para bom entendedor" style="object-position:50% 40%">
+        <div class="body"><p class="kind">Podcast</p><h3>Para bom entendedor</h3><p>Ouvir no Spotify.</p></div>
+      </a>
+      <a class="card" href="https://www.youtube.com/channel/UCc5rWfyErkfgQmwejBTrlhg">
+        <img src="{{yt1.jpg}}" alt="Imagem do canal Para bom entendedor" style="object-fit:contain;background:#ffe07a">
+        <div class="body"><p class="kind">YouTube</p><h3>Para bom entendedor!</h3><p>O canal em vídeo.</p></div>
+      </a>
+      <a class="card" href="https://www.youtube.com/channel/UCxgGAvumgH0b60u8MZu4K3g">
+        <img src="{{yt2.jpg}}" alt="Imagem do canal Física XXI">
+        <div class="body"><p class="kind">YouTube</p><h3>Física XXI</h3><p>Vídeos de Física Contemporânea.</p></div>
+      </a>
+    </div>
+
+    <div class="book">
+      <a href="https://laisnova.com/store/F%C3%8DSICA-XXI-Introdu%C3%A7%C3%A3o-%C3%A0-F%C3%ADsica-Contempor%C3%A2nea-p257231118"><img src="{{book.jpg}}" alt="Capa do livro Física XXI" width="360" height="552"></a>
+      <div>
+        <p class="kind" style="font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);margin:0 0 4px">Livro</p>
+        <h3>Física XXI — Introdução à Física Contemporânea</h3>
+        <p>Uma introdução à Física do século XXI.</p>
+        <a class="btn" href="https://laisnova.com/store/F%C3%8DSICA-XXI-Introdu%C3%A7%C3%A3o-%C3%A0-F%C3%ADsica-Contempor%C3%A2nea-p257231118">Ver o livro</a>
+      </div>
+    </div>
+
+    <div class="block">
+      <header>
+        <h3>Comunicar Ciência, Antena Minho</h3>
+        <a href="https://open.spotify.com/show/791c92PtPoBbCbw6KB58rb">Ouvir o programa no Spotify →</a>
+      </header>
+
+      <details open>
+        <summary>4ª temporada <span>2025 · 2 episódios</span></summary>
+        <ul class="list">
+          <li><time datetime="2025-02-11">11/02/2025</time><a href="https://open.spotify.com/episode/1uJ4enL3EU2sfQdEKtdnYd">Ano Internacional da Tecnologia e Ciência Quântica (2)</a></li>
+          <li><time datetime="2025-01-28">28/01/2025</time><a href="https://open.spotify.com/episode/5kGGgU9Tnq4dKuBD6ktqA2?si=ZjZBUa0fQ_ODLc8lIX1b-Q">Ano Internacional da Tecnologia e Ciência Quântica (1)</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>3ª temporada <span>2023 · 1 episódio</span></summary>
+        <ul class="list">
+          <li><time datetime="2023-11-14">14/11/2023</time><a href="https://open.spotify.com/episode/7yZy7pkjiObynEBTJB1Rbf?si=r0_oowbzRNme-F9XnRsJCQ">O prémio Nobel da química 2023</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>2ª temporada <span>2022–2023 · 9 episódios</span></summary>
+        <ul class="list">
+          <li><time datetime="2023-10-25">25/10/2023</time><a href="https://open.spotify.com/episode/6rufOqXxq8GcX5s3jMwf34?si=v0rSYWlnQ5u-E7QPrDQs0A">O prémio Nobel da Física 2023</a></li>
+          <li><time datetime="2023-07-04">04/07/2023</time><a href="https://open.spotify.com/episode/2lTXmwcE8mpTgdramECOgd?si=hX-celkYTLCEmo6MR5m31w">Entropia e desordem</a></li>
+          <li><time datetime="2023-06-20">20/06/2023</time><a href="https://open.spotify.com/episode/0uWT5KXTSsuR58eBNhJnJC?si=CeRJqGdCRbCwwM2ELoUxcA">Qualidade da energia</a></li>
+          <li><time datetime="2023-02-14">14/02/2023</time><a href="https://open.spotify.com/episode/5lNvYEB9ghEF4vLgxLRys7">Energia e potência</a></li>
+          <li><time datetime="2023-01-31">31/01/2023</time><a href="https://open.spotify.com/episode/4y1rbalmEjNVcIXbaYL3HZ">O spin</a></li>
+          <li><time datetime="2022-12-27">27/12/2022</time><a href="https://open.spotify.com/episode/5qdfVPqFp95JZ0ey8L4pzP">Radiações</a></li>
+          <li><time datetime="2022-12-13">13/12/2022</time><a href="https://open.spotify.com/episode/2xn4V7ExbJB1wmve8fvQ1k">O ponto de Poisson</a></li>
+          <li><time datetime="2022-11-22">22/11/2022</time><a href="https://open.spotify.com/episode/6xYP7SxUmCHRfnzkfNywmi">Os prémios Nobel da Física 2022</a></li>
+          <li><time datetime="2022-11-08">08/11/2022</time><a href="https://open.spotify.com/episode/50ZvXgJTgQAO5tB2RUAFmr">Os neutrões</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>1ª temporada <span>2022 · 14 episódios</span></summary>
+        <ul class="list">
+          <li><time datetime="2022-10-18">18/10/2022</time><a href="https://open.spotify.com/episode/5lGGckkTn1CgBTDD97WOby?si=bc4f82e5b2c54e9a">É difícil fazer uma bomba nuclear?</a></li>
+          <li><time datetime="2022-09-27">27/09/2022</time><a href="https://open.spotify.com/episode/4EyEdUb7NvOUQYzy8Ar4p4?si=d6bf5d47cba646db">Escalas de energia</a></li>
+          <li><time datetime="2022-09-13">13/09/2022</time><a href="https://open.spotify.com/episode/2AGB2ypfQy9tVay9EypZOp?si=36c67df0d1da46cc">Centrais nucleares</a></li>
+          <li><time datetime="2022-09-06">06/09/2022</time><a href="https://open.spotify.com/episode/2Z2rD9o1VF2Wy9zmJKdFsE?si=9abcb73ed9fe4be1">Níveis de energia</a></li>
+          <li><time datetime="2022-08-23">23/08/2022</time><a href="https://open.spotify.com/episode/41TTZRaz5bXewuAutXJr1X?si=297fbce4051f43da">Música e Física quântica</a></li>
+          <li><time datetime="2022-08-09">09/08/2022</time><a href="https://open.spotify.com/episode/5pd56RwVWC61HBkZVIAHBB?si=0b081f2013f046f8">Entrelaçamento quântico</a></li>
+          <li><time datetime="2022-08-03">03/08/2022</time><a href="https://www.antenaminho.pt/podcasts/comunicar-ciencia-episodio-30/5086">Níveis de energia</a></li>
+          <li><time datetime="2022-07-19">19/07/2022</time><a href="https://open.spotify.com/episode/1c9Cv7kwOneWhxAML2GYbU?si=38d1b60bd1db42d4">A riqueza do estado quântico</a></li>
+          <li><time datetime="2022-07-05">05/07/2022</time><a href="https://open.spotify.com/episode/3ZwH0vlPgWJYnr2Dvbfw2f?si=71eb053d12cf45f1">Estados clássicos e estados quânticos</a></li>
+          <li><time datetime="2022-06-21">21/06/2022</time><a href="https://open.spotify.com/episode/1v4b6gP0hrj3i01uFXQDZH">Objectos quânticos: como funcionam</a></li>
+          <li><time datetime="2022-06-07">07/06/2022</time><a href="https://open.spotify.com/episode/78fdRYiyCLrwu5MbOMzffM">Física quântica: entra-nos pelos olhos</a></li>
+          <li><time datetime="2022-05-24">24/05/2022</time><a href="https://open.spotify.com/episode/3Ne1z8xUY5FtbXONe9m1wU">Luz e massa</a></li>
+          <li><time datetime="2022-05-10">10/05/2022</time><a href="https://open.spotify.com/episode/0VwwjhJlewirT1p2xw5vWE">O Espaço-Tempo</a></li>
+          <li><time datetime="2022-04-12">12/04/2022</time><a href="https://open.spotify.com/episode/2Z6lzckQ5yzSVtaZiNJ89X">Os paradigmas da Física</a></li>
+        </ul>
+      </details>
+    </div>
+
+    <div class="block">
+      <header><h3>Podcast da Escola de Ciências</h3></header>
+      <ul class="list">
+        <li><span class="src">Episódio</span><a href="https://open.spotify.com/episode/3xdB8qhZW9ULkYNl91xQ2c?si=rlelBhAST4GvW_0YB-sjKw">Paradigmas da Física: Como mudamos a forma de compreender o mundo</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="opiniao" class="tinted">
+  <div class="wrap">
+    <h2>Artigos de opinião</h2>
+    <p class="intro">Textos publicados na imprensa, a título pessoal.</p>
+    <div class="cols">
+      <div>
+        <h3>Observador</h3>
+        <ul class="list">
+          <li><time datetime="2024-08-07">07/08/2024</time><a href="https://observador.pt/opiniao/para-quando-acabar-com-o-vandalismo/">Para quando acabar com o vandalismo?</a></li>
+          <li><time datetime="2024-04-21">21/04/2024</time><a href="https://observador.pt/opiniao/dialogo-qual-dialogo/">Diálogo? Qual diálogo?</a></li>
+          <li><time datetime="2024-02-25">25/02/2024</time><a href="https://observador.pt/opiniao/egoismo-ou-inveja/">Egoísmo ou inveja?</a></li>
+          <li><time datetime="2023-10-20">20/10/2023</time><a href="https://observador.pt/opiniao/nunca-mais/">Nunca mais!</a></li>
+          <li><time datetime="2023-09-18">18/09/2023</time><a href="https://observador.pt/opiniao/a-china-esta-a-paralisar/">A China está a paralisar?</a></li>
+        </ul>
+        <details>
+          <summary>Artigos anteriores <span>2019–2023 · 15 artigos</span></summary>
+          <ul class="list">
+            <li><time datetime="2023-08-22">22/08/2023</time><a href="https://observador.pt/opiniao/dois-aspectos-a-sublinhar-na-guerra-da-ucrania/">Dois aspectos a sublinhar na guerra da Ucrânia</a></li>
+            <li><time datetime="2022-05-24">24/05/2022</time><a href="https://observador.pt/opiniao/vamos-falar-claro-sobre-o-aborto/">Vamos falar claro sobre o aborto</a></li>
+            <li><time datetime="2022-05-02">02/05/2022</time><a href="https://observador.pt/opiniao/a-direita-envergonhada/">A direita envergonhada</a></li>
+            <li><time datetime="2022-03-20">20/03/2022</time><a href="https://observador.pt/opiniao/sete-razoes-pelas-quais-a-russia-vai-perder-a-guerra/">Sete razões pelas quais a Rússia vai perder a guerra</a></li>
+            <li><time datetime="2021-12-27">27/12/2021</time><a href="https://observador.pt/opiniao/tres-perspetivas-para-2022/">Três perspetivas para 2022</a></li>
+            <li><time datetime="2021-08-22">22/08/2021</time><a href="https://observador.pt/opiniao/inseguranca-internacional/">Insegurança internacional</a></li>
+            <li><time datetime="2021-05-11">11/05/2021</time><a href="https://observador.pt/opiniao/solucoes-liberais-para-os-problemas-sociais/">Soluções liberais para os problemas sociais</a></li>
+            <li><time datetime="2021-04-18">18/04/2021</time><a href="https://observador.pt/opiniao/a-extraordinaria-precisao/">A extraordinária precisão</a></li>
+            <li><time datetime="2019-09-25">25/09/2019</time><a href="https://observador.pt/opiniao/o-pensamento-dos-extremistas/">O pensamento dos extremistas</a></li>
+            <li><time datetime="2019-09-12">12/09/2019</time><a href="https://observador.pt/opiniao/vamos-tentar-outra-vez-o-socialismo/">Vamos tentar outra vez o socialismo?</a></li>
+            <li><time datetime="2019-08-01">01/08/2019</time><a href="https://observador.pt/opiniao/todos-fazem-falta/">Todos fazem falta</a></li>
+            <li><time datetime="2019-06-30">30/06/2019</time><a href="https://observador.pt/opiniao/historia-extraordinaria/">História extraordinária</a></li>
+            <li><time datetime="2019-06-14">14/06/2019</time><a href="https://observador.pt/opiniao/naturalmente/">Naturalmente</a></li>
+            <li><time datetime="2019-05-22">22/05/2019</time><a href="https://observador.pt/opiniao/dois-liberalismos/">Dois liberalismos</a></li>
+            <li><time datetime="2019-05-09">09/05/2019</time><a href="https://observador.pt/opiniao/um-salario-minimo-motivante/">Um salário mínimo motivante</a></li>
+          </ul>
+        </details>
+      </div>
+      <div>
+        <h3>Noutras publicações</h3>
+        <ul class="list">
+          <li><time datetime="2025-03-30">30/03/2025</time><a href="https://www.revistaminerva.pt/ano-internacional-da-ciencia-e-tecnologia-quantica/">Ano Internacional da Ciência e Tecnologia Quântica <small>· Revista Minerva Universitária</small></a></li>
+          <li><time datetime="2021-05-24">24/05/2021</time><a href="https://noticiasviriato.pt/liberdade-para-que-te-quero/">Liberdade para que te quero <small>· Notícias Viriato</small></a></li>
+          <li><time datetime="2021-04-28">28/04/2021</time><a href="https://noticiasviriato.pt/valores-que-valem-a-pena-defender/">Valores que vale a pena defender <small>· Notícias Viriato</small></a></li>
+          <li><time datetime="2021-04-15">15/04/2021</time><a href="https://adamah.media/all-truth-leads-us-to-god/" lang="en">All truth leads us to God <small lang="pt">· Adamah Media</small></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pessoal">
+  <div class="wrap">
+    <h2>Outras coisas</h2>
+    <div class="two" style="margin-top:28px">
+      <div class="prose">
+        <p>Sou de Guimarães, mas fui ao Porto nascer em 1967. Vivo em Braga desde 1990.</p>
+        <p>Estudei a minha <a href="http://hawk.fisica.uminho.pt/familia/">árvore genealógica</a> e posso concluir que até ao século XVIII pelo menos, a minha família é do Norte de Portugal, com especial destaque para Guimarães e Barcelos. Mas também Porto, Mangualde e Santa Maria da Feira.</p>
+      </div>
+      <dl class="meta">
+        <dt>Hobbies</dt><dd><a href="http://hawk.fisica.uminho.pt/familia/ppl/j/z/H0YH58AD5UOMHAFCZJ.html">Genealogia</a>, voluntariado, YouTuber, domótica</dd>
+        <dt>Política</dt><dd>Personalismo, liberalismo humano, republicano</dd>
+        <dt>Religião</dt><dd><a href="http://w2.vatican.va/content/vatican/pt.html">Católica</a>, <a href="https://opusdei.org/pt-pt/">Opus Dei</a></dd>
+        <dt>Associações</dt><dd><a href="http://www.iop.org/" lang="en">Institute of Physics</a></dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="contact">
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <h2>Contacto</h2>
+        <!-- O email é uma imagem (sem texto nem mailto) para dificultar a recolha por bots. -->
+        <p class="email"><img src="{{email.png}}" alt="Endereço de email, apresentado como imagem" width="296" height="32"></p>
+      </div>
+      <ul class="social">
+        <li><a href="https://www.linkedin.com/pub/ricardo-mendes-ribeiro/1a/600/b07">LinkedIn</a></li>
+        <li><a href="https://orcid.org/0000-0002-1485-6809">ORCID</a></li>
+        <li><a href="https://www.twitter.com/RMRibeiro_">X / Twitter</a></li>
+        <li><a href="https://www.youtube.com/channel/UCc5rWfyErkfgQmwejBTrlhg">YouTube</a></li>
+        <li><a href="https://creators.spotify.com/pod/show/ricardomendesribeiro">Spotify</a></li>
+        <li><a href="https://www.facebook.com/ricardo.ribeiro.140193">Facebook</a></li>
+        <li><a href="https://anchor.fm/s/101028ddc/podcast/rss">RSS do podcast</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Ricardo Mendes Ribeiro 2022–2026</span>
+    <a href="#topo">Voltar ao topo ↑</a>
+  </div>
+</footer>
+</body>
+</html>
